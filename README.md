@@ -1,8 +1,26 @@
-# React + Vite
+# React | Component practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React training project that combines component composition, interactive tabs and state management.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Teaching and comparison sections.
+- Tab navigation, feedback and effect examples.
+- Reusable header, button and modal components; custom input hook.
+
+## Tech stack
+
+React · JavaScript · Vite · styled-components.
+
+## Local development
+
+Install Node.js and npm. Run the commands from the repository root.
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
+
+The development server URL is printed by Vite. These are the scripts defined in `package.json`.
